@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="estiloprojeto.css" rel="stylesheet">
+    <title>Estilo & Charme</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jomolhari&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div id="fundo">
+        <header id="topo">
+            <div class="container">
+                <img src="imagens/ChatGPT Image 6 de out. de 2025, 19_55_41.png" id="logo">
+                <div id="menu">
+                    <h2 class="gold">Roupas</h2>
+                    <h2 class="gold">Jeans</h2>
+                    <h2 class="gold">Moda Praia</h2>
+                    <h2 class="gold">Fitness</h2>
+                    <h2 class="gold">Acessórios</h2>
+                </div>
+
+                <section id="secao-form">
+                    <h1>Entre em Contato</h1>
+                    <p>Tire suas dúvidas ou envie sugestões para nossa equipe.</p>
+
+                    <form id="meu-formulario">
+                        <div class="campo">
+                            <label>Nome Completo:</label>
+                            <input type="text" name="nome" placeholder="Digite seu nome..." required>
+                        </div>
+
+                        <div class="campo">
+                            <label>E-mail:</label>
+                            <input type="email" name="email" placeholder="exemplo@email.com" required>
+                        </div>
+
+                        <div class="campo">
+                            <label>Assunto Principal:</label>
+                            <select name="assunto">
+                                <option value="duvidas">Dúvidas sobre Pedido</option>
+                                <option value="trocas">Trocas e Devoluções</option>
+                                <option value="parcerias">Parcerias/Influenciadores</option>
+                                <option value="outros">Outros</option>
+                            </select>
+                        </div>
+
+                        <div class="campo-radio">
+                            <label>Como prefere ser respondido?</label>
+                            <div class="opcoes">
+                                <label><input type="radio" name="contato" value="email" checked> E-mail</label>
+                                <label><input type="radio" name="contato" value="whatsapp"> WhatsApp</label>
+                            </div>
+                        </div>
+
+                        <div class="campo">
+                            <label>Sua Mensagem:</label>
+                            <textarea name="mensagem" rows="6" placeholder="Escreva aqui..."></textarea>
+                        </div>
+
+                        <button type="submit" id="botao-enviar">Enviar Formuário</button>
+                    </form>
+                </section>
+            </div>
+</body>
+
+</html>
